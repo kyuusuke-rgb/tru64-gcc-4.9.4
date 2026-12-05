@@ -4,7 +4,7 @@ Native GCC 4.9.4 port and runtime for Tru64 UNIX V5.1B on DEC Alpha.
 
 This repository currently documents and distributes the verified EV56 build. An EV67 build is in progress and will be added after validation.
 
-<img width="1897" height="515" alt="スクリーンショット 2026-12-05 075854" src="https://github.com/user-attachments/assets/70d69457-9d46-4fa2-b250-3be46cbbf02b" />
+<img width="1897" height="515" alt="EV56 native bootstrap: Stage 2 / Stage 3 comparison successful" src="https://github.com/user-attachments/assets/70d69457-9d46-4fa2-b250-3be46cbbf02b" />
 
 
 ## Verified platform
