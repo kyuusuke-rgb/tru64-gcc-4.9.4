@@ -1,0 +1,4 @@
+SHA256(gcc-4.9.4-tru64-source-RESEARCH-PRESERVE.tar.gz)= 03e66c93bf45447a71c88ded010a2074fdfba24033c64557b85490b0319521f7
+SHA256(gcc-4.9.4-tru64-ev56-bootstrap-PASS-build.tar.gz)= be52559249ec887e6dcac875c065a92eb0f67a96a9b7863a5afb30ae8138375c
+SHA256(gcc-4.9.4-tru64-alpha-ev56-staged-install.tar.gz)= d531e789d3355aef9954334edb64740e24314631f4e0ea9cbf0b2cefe2bf9a67
+SHA256(gcc-4.9.4-tru64-ev56-logs.tar.gz)= f667c6497d41a0de346b5af7f5d5b8bbbcefd593d3f22788d25a19018796d3e3
